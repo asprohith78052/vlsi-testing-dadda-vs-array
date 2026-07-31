@@ -1,0 +1,62 @@
+* Log file for the circuit am4.bench.
+* Number of faults detected by each test pattern:
+
+fpTestFile    1: 00100100 00010000  118 faults detected
+fpTestFile    2: 11001110 10101000   71 faults detected
+fpTestFile    3: 10111011 10011001   67 faults detected
+fpTestFile    4: 01111111 01000111   40 faults detected
+fpTestFile    5: 11000011 00100100   16 faults detected
+fpTestFile    6: 01010101 00100110   11 faults detected
+fpTestFile    7: 11110110 01011010    5 faults detected
+fpTestFile    8: 10011001 10001010    3 faults detected
+fpTestFile    9: 11101100 10101000    9 faults detected
+fpTestFile   10: 10111010 10000110    7 faults detected
+
+End of test pattern generation.
+
+	*******************************************************
+	*                                                     *
+	*          Welcome to atalanta (version 2.0)          *
+	*                                                     *
+	*               Dong S. Ha (ha@vt.edu)                *
+	*            Web: http://www.ee.vt.edu/ha             *
+	*  Virginia Polytechnic Institute & State University  *
+	*                                                     *
+	*******************************************************
+
+******   SUMMARY OF TEST PATTERN GENERATION RESULTS   ******
+1. Circuit structure
+   Name of the circuit                       : Benchmark_"array_multiplier_4bit"_written_by_ABC_on_Thu_Feb_26_22:46:49_2026
+   Number of primary inputs                  : 8
+   Number of primary outputs                 : 8
+   Number of gates                           : 199
+   Level of the circuit                      : 42
+
+2. ATPG parameters
+   Test pattern generation Mode              : RPT + DTPG + TC
+   Limit of random patterns (packets)        : 100
+   Backtrack limit                           : 10
+   Initial random number generator seed      : 1772171857
+   Test pattern compaction Mode              : REVERSE + SHUFFLE 
+   Limit of shuffling compaction             : 2
+   Number of shuffles                        : 6
+
+3. Test pattern generation results
+   Number of test patterns before compaction : 17
+   Number of test patterns after compaction  : 10
+   Fault coverage                            : 99.713 %
+   Number of collapsed faults                : 348
+   Number of identified redundant faults     : 1
+   Number of aborted faults                  : 0
+   Total number of backtrackings             : 4
+
+4. Memory used                               : 0.000 MB
+
+5. CPU time
+   Initialization                            : 0.000 Secs
+   Fault simulation                          : 0.000 Secs
+   FAN                                       : 0.000 Secs
+   Total                                     : 0.000 Secs
+
+* List of identified redundant faults:
+new_n37->new_n66 /1

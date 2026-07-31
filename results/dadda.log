@@ -1,0 +1,107 @@
+* Log file for the circuit dadda.bench.
+* Number of faults detected by each test pattern:
+
+fpTestFile    1: 10011101 11000110  130 faults detected
+fpTestFile    2: 11111111 10001110   88 faults detected
+fpTestFile    3: 10100011 00111100   58 faults detected
+fpTestFile    4: 11101110 10000100   21 faults detected
+fpTestFile    5: 11111101 10100001   31 faults detected
+fpTestFile    6: 11101011 11010010   26 faults detected
+fpTestFile    7: 11111011 11001110   10 faults detected
+fpTestFile    8: 11100101 01100010   13 faults detected
+fpTestFile    9: 11110111 01000001    6 faults detected
+fpTestFile   10: 11011011 11111110    7 faults detected
+fpTestFile   11: 11011101 10011110    7 faults detected
+fpTestFile   12: 11111100 10110000    6 faults detected
+fpTestFile   13: 11111001 11100001    2 faults detected
+fpTestFile   14: 01010111 00110001    8 faults detected
+fpTestFile   15: 01101100 01001000    4 faults detected
+
+End of test pattern generation.
+
+	*******************************************************
+	*                                                     *
+	*          Welcome to atalanta (version 2.0)          *
+	*                                                     *
+	*               Dong S. Ha (ha@vt.edu)                *
+	*            Web: http://www.ee.vt.edu/ha             *
+	*  Virginia Polytechnic Institute & State University  *
+	*                                                     *
+	*******************************************************
+
+******   SUMMARY OF TEST PATTERN GENERATION RESULTS   ******
+1. Circuit structure
+   Name of the circuit                       : Benchmark_"dadda_multiplier"_written_by_ABC_on_Fri_Jul_31_22:42:24_2026
+   Number of primary inputs                  : 8
+   Number of primary outputs                 : 8
+   Number of gates                           : 259
+   Level of the circuit                      : 29
+
+2. ATPG parameters
+   Test pattern generation Mode              : RPT + DTPG + TC
+   Limit of random patterns (packets)        : 100
+   Backtrack limit                           : 10
+   Initial random number generator seed      : 1785518080
+   Test pattern compaction Mode              : REVERSE + SHUFFLE 
+   Limit of shuffling compaction             : 2
+   Number of shuffles                        : 6
+
+3. Test pattern generation results
+   Number of test patterns before compaction : 27
+   Number of test patterns after compaction  : 1
+   Fault coverage                            : 91.048 %
+   Number of collapsed faults                : 458
+   Number of identified redundant faults     : 41
+   Number of aborted faults                  : 0
+   Total number of backtrackings             : 56
+
+4. Memory used                               : 0.000 MB
+
+5. CPU time
+   Initialization                            : 0.000 Secs
+   Fault simulation                          : 0.000 Secs
+   FAN                                       : 0.000 Secs
+   Total                                     : 0.000 Secs
+
+* List of identified redundant faults:
+new_n273 /1
+new_n45->new_n271 /1
+new_n255 /1
+new_n212->new_n254 /1
+new_n245 /1
+new_n45->new_n243 /1
+new_n45->new_n201 /1
+new_n227 /1
+new_n213 /1
+new_n223 /1
+new_n118->new_n184 /1
+new_n182 /1
+new_n180 /1
+new_n110->new_n179 /1
+new_n119->new_n179 /1
+new_n111->new_n177 /1
+new_n118->new_n177 /1
+new_n109->new_n176 /1
+new_n117->new_n176 /1
+new_n72->new_n134 /1
+new_n132 /1
+new_n130 /1
+new_n64->new_n129 /1
+new_n73->new_n129 /1
+new_n65->new_n127 /1
+new_n72->new_n127 /1
+new_n63->new_n126 /1
+new_n71->new_n126 /1
+new_n168->new_n222 /1
+new_n222 /0
+new_n220 /1
+new_n218 /1
+new_n160->new_n217 /1
+new_n169->new_n217 /1
+new_n216 /1
+new_n161->new_n215 /1
+new_n168->new_n215 /1
+new_n158->new_n214 /1
+new_n167->new_n214 /1
+new_n163 /1
+new_n161 /0

@@ -1,0 +1,3 @@
+read_blif am2.blif
+strash
+write_bench -l am2.bench

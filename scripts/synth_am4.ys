@@ -1,0 +1,13 @@
+read_verilog array_multiplier_4bit.v
+hierarchy -top array_multiplier_4bit
+flatten
+proc
+techmap
+rename -enumerate
+opt_clean -purge
+show -format dot -prefix am4
+show -format svg -prefix am4
+write_blif am4.blif
+write_verilog am4_structural.v
+
+

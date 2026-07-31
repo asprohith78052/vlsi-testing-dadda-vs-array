@@ -1,0 +1,17 @@
+* Name of circuit:  am2.bench
+* Primary inputs :
+  a[0] a[1] b[0] b[1] 
+  
+* Primary outputs:
+  p[0] p[1] p[2] p[3] 
+  
+
+* Test patterns and fault free responses:
+
+   1: 0010 0000
+   2: 0111 0110
+   3: 0100 0000
+   4: 1101 0110
+   5: 0001 0000
+   6: 1000 0000
+   7: 1111 1001

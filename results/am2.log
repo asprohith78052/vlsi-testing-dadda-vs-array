@@ -1,0 +1,60 @@
+* Log file for the circuit am2.bench.
+* Number of faults detected by each test pattern:
+
+fpTestFile    1: 0010 0000   16 faults detected
+fpTestFile    2: 0111 0110   12 faults detected
+fpTestFile    3: 0100 0000    4 faults detected
+fpTestFile    4: 1101 0110    5 faults detected
+fpTestFile    5: 0001 0000    1 faults detected
+fpTestFile    6: 1000 0000    1 faults detected
+fpTestFile    7: 1111 1001    7 faults detected
+
+End of test pattern generation.
+
+	*******************************************************
+	*                                                     *
+	*          Welcome to atalanta (version 2.0)          *
+	*                                                     *
+	*               Dong S. Ha (ha@vt.edu)                *
+	*            Web: http://www.ee.vt.edu/ha             *
+	*  Virginia Polytechnic Institute & State University  *
+	*                                                     *
+	*******************************************************
+
+******   SUMMARY OF TEST PATTERN GENERATION RESULTS   ******
+1. Circuit structure
+   Name of the circuit                       : Benchmark_"array_multiplier_2bit"_written_by_ABC_on_Thu_Feb_26_22:35:09_2026
+   Number of primary inputs                  : 4
+   Number of primary outputs                 : 4
+   Number of gates                           : 22
+   Level of the circuit                      : 7
+
+2. ATPG parameters
+   Test pattern generation Mode              : RPT + DTPG + TC
+   Limit of random patterns (packets)        : 100
+   Backtrack limit                           : 10
+   Initial random number generator seed      : 1772171841
+   Test pattern compaction Mode              : REVERSE + SHUFFLE 
+   Limit of shuffling compaction             : 2
+   Number of shuffles                        : 4
+
+3. Test pattern generation results
+   Number of test patterns before compaction : 8
+   Number of test patterns after compaction  : 7
+   Fault coverage                            : 95.833 %
+   Number of collapsed faults                : 48
+   Number of identified redundant faults     : 2
+   Number of aborted faults                  : 0
+   Total number of backtrackings             : 2
+
+4. Memory used                               : 0.000 MB
+
+5. CPU time
+   Initialization                            : 0.000 Secs
+   Fault simulation                          : 0.000 Secs
+   FAN                                       : 0.000 Secs
+   Total                                     : 0.000 Secs
+
+* List of identified redundant faults:
+new_n20->p[3] /1
+new_n27 /1

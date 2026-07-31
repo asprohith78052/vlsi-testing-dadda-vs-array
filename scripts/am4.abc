@@ -1,0 +1,4 @@
+read_blif am4.blif
+strash
+write_bench -l am4.bench
+

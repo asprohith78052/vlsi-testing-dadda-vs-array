@@ -1,0 +1,15 @@
+read_verilog dadda_multiplier.v
+read_verilog carry_lookahead_adder_6bit.v
+read_verilog half_adder.v
+read_verilog full_adder.v
+read_verilog partial_product_generator.v
+hierarchy -top dadda_multiplier
+flatten
+proc
+techmap
+rename -enumerate
+opt_clean -purge
+show -format dot -prefix dadda
+show -format svg -prefix dadda
+write_blif dadda.blif
+write_verilog dadda_structural.v

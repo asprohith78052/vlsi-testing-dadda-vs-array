@@ -1,0 +1,4 @@
+read_blif dadda.blif
+strash
+write_bench -l dadda.bench
+

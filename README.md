@@ -527,8 +527,7 @@ B.Tech in Electronics and Communication Engineering
 
 Indian Institute of Information Technology Kottayam (IIIT Kottayam)
 
-GitHub: https://github.com/<your-username>
-
+GitHub: [@asprohith78052](https://github.com/asprohith78052)
 ---
 
 # License
